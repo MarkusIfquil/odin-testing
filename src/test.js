@@ -6,6 +6,6 @@ import {
     analyzeArray,
 } from "./index.js";
 
-test("returns", () => {
-    expect(capitalize("")).toHaveReturned();
+test("returns a string", () => {
+    expect(typeof capitalize("")).toBe("string");
 });
