@@ -1,10 +1,4 @@
-import {
-    capitalize,
-    reverseString,
-    calculator,
-    caesarCipher,
-    analyzeArray,
-} from "./capitalize.js";
+import { capitalize } from "./capitalize.js";
 
 test("returns a string", () => {
     expect(typeof capitalize("")).toBe("string");
